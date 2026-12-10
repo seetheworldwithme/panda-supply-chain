@@ -3,9 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "dev": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service serve",
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "report": "vue-cli-service build --report",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service build",
+    "report": "NODE_OPTIONS=--openssl-legacy-provider vue-cli-service build --report",
     "test": "node tests/fe_unit_test.mjs"
   },
   "dependencies": {

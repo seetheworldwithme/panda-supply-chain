@@ -16,4 +16,8 @@ module.exports = {
     // },
     
     // outputDir: 'hello', // 打包名称
+
+    devServer: {
+        port: 12345,                                                   // 开发服务器端口(GCP 防火墙已按此端口放行)
+    },
 };
